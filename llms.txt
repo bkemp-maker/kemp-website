@@ -19,7 +19,36 @@
 - [Hammer Toes & Mallet Toes](https://kempfootmd.com/hammer-toes-mallet-toes.html)
 - [Tarsal Tunnel Syndrome](https://kempfootmd.com/tarsal-tunnel-syndrome.html)
 
-## Patient education
+## Learn: foot and ankle condition articles
+- [Achilles Tendinitis and Tendinopathy](https://kempfootmd.com/achilles-tendinitis.html): Achilles tendinitis and tendinopathy explained: causes, symptoms, insertional vs. non-insertional pain, and nonsurgical and surgical treatment options.
+- [Achilles Tendon Rupture](https://kempfootmd.com/achilles-tendon-rupture.html): What happens when the Achilles tendon ruptures, how it is diagnosed, surgical and nonsurgical treatment, and what recovery looks like.
+- [Peroneal Tendon Disorders and Tears](https://kempfootmd.com/peroneal-tendon-disorders.html): Peroneal tendonitis, tears and subluxation cause pain on the outside of the ankle. Learn the causes, symptoms and treatment options.
+- [Tendonitis and Tendon Ruptures of the Foot and Ankle](https://kempfootmd.com/tendonitis-tendon-ruptures.html): An overview of tendonitis and tendon ruptures in the foot and ankle beyond the Achilles, including anterior tibial and flexor hallucis longus tendons.
+- [Ankle Sprains and High Ankle Sprains](https://kempfootmd.com/ankle-sprains.html): Common ankle sprains and high ankle (syndesmotic) sprains explained: grades, symptoms, when to get an X-ray, and treatment and recovery.
+- [Ankle Fractures](https://kempfootmd.com/ankle-fractures.html): Ankle fractures explained: types of broken ankle, when surgery is needed, and what recovery looks like after a broken ankle.
+- [Ankle Arthritis](https://kempfootmd.com/ankle-arthritis.html): Ankle arthritis from wear, old injuries or rheumatoid arthritis: symptoms, diagnosis and treatments from bracing and injections to fusion and ankle replacement.
+- [Osteochondral Lesions of the Talus](https://kempfootmd.com/osteochondral-lesions-talus.html): Osteochondral lesions of the talus are cartilage and bone injuries inside the ankle. Learn the symptoms, diagnosis, and treatment options.
+- [Ankle Impingement](https://kempfootmd.com/ankle-impingement.html): Anterior and posterior ankle impingement: bone spurs and scar tissue that pinch the ankle. Learn the symptoms and treatment options.
+- [Foot Fractures](https://kempfootmd.com/foot-fractures.html): Broken foot bones explained: metatarsal (including Jones), heel (calcaneus), talus and Lisfranc injuries, with symptoms and treatment.
+- [Fracture Malunion and Nonunion](https://kempfootmd.com/fracture-nonunion-malunion.html): When a foot or ankle fracture heals out of position (malunion) or fails to heal (nonunion): causes, symptoms and reconstruction options.
+- [Stress Fractures of the Foot and Ankle](https://kempfootmd.com/stress-fractures.html): Stress fractures are small cracks from repeated stress. Learn the warning signs, high-risk locations, and how foot and ankle stress fractures are treated.
+- [Crush Injuries of the Foot](https://kempfootmd.com/crush-injuries.html): Crush injuries of the foot can damage bone, soft tissue and nerves. Learn the emergency warning signs, including compartment syndrome, and treatment.
+- [Tailor’s Bunion (Bunionette)](https://kempfootmd.com/tailors-bunion.html): A tailor’s bunion, or bunionette, is a painful bump at the base of the little toe. Learn the causes, symptoms, and nonsurgical and surgical treatment.
+- [Turf Toe](https://kempfootmd.com/turf-toe.html): Turf toe is a sprain of the ligaments under the big toe joint. Learn the grades of injury, symptoms and treatment.
+- [Sesamoiditis and Sesamoid Fractures](https://kempfootmd.com/sesamoiditis.html): The sesamoids are two small bones under the big toe joint. Learn about sesamoiditis, sesamoid fractures, symptoms and treatment.
+- [Metatarsalgia](https://kempfootmd.com/metatarsalgia.html): Metatarsalgia is pain in the ball of the foot. Learn common causes, related conditions such as plantar plate tears and neuromas, and treatment.
+- [High Arches and Cavovarus Foot](https://kempfootmd.com/cavus-foot.html): High arches (cavus foot) and cavovarus deformity: causes, symptoms such as ankle instability and outer foot pain, and treatment options.
+- [Tarsal Coalition](https://kempfootmd.com/tarsal-coalition.html): A tarsal coalition is an abnormal connection between foot bones that can cause a stiff, painful flatfoot, often in teens. Learn the symptoms and treatment.
+- [Accessory Navicular](https://kempfootmd.com/accessory-navicular.html): An accessory navicular is an extra bone on the inner side of the foot that can become painful. Learn the symptoms and treatment.
+- [Haglund’s Deformity](https://kempfootmd.com/haglunds-deformity.html): Haglund’s deformity, or "pump bump," is a bony enlargement at the back of the heel. Learn the symptoms, related conditions and treatment.
+- [Foot Arthritis: Midfoot and Hindfoot](https://kempfootmd.com/foot-arthritis.html): Arthritis in the midfoot and hindfoot joints: causes, symptoms, and treatment from shoes and inserts to injections and fusion surgery.
+- [Rheumatoid Arthritis of the Foot and Ankle](https://kempfootmd.com/rheumatoid-arthritis-foot-ankle.html): How rheumatoid arthritis affects the foot and ankle, from forefoot deformity to flatfoot, and how it is treated alongside your rheumatologist.
+- [Charcot Arthropathy (Charcot Foot)](https://kempfootmd.com/charcot-foot.html): Charcot arthropathy is a serious complication of nerve damage, most often from diabetes. Learn the warning signs of a red, hot, swollen foot and treatment.
+- [Nerve Entrapments of the Foot and Ankle](https://kempfootmd.com/nerve-entrapments.html): Pinched nerves in the foot and ankle cause burning, tingling and numbness. Learn about common nerve entrapments and treatment.
+- [PRP Injections](https://kempfootmd.com/prp-injections.html): ultrasound-guided platelet-rich plasma injections
+- [All articles](https://kempfootmd.com/education.html)
+
+## Post-op care
 - [Recovery After Forefoot Surgery](https://kempfootmd.com/forefoot-surgery-recovery.html)
 - [Recovery After Midfoot, Hindfoot & Ankle Surgery](https://kempfootmd.com/ankle-surgery-recovery.html)
 - [Pain Management After Surgery](https://kempfootmd.com/post-op-pain-management.html)
