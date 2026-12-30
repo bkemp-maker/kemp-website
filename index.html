@@ -442,6 +442,11 @@ header.site .hbar{position:relative}
 #prp h2{margin-top:0}
 @media(max-width:820px){#prp .prpgrid{grid-template-columns:1fr}}
 #prp .prpfig img{width:100%;height:auto;display:block;border-radius:14px}
+/* In the News (Bailey Dec 29 2026): bigger titles, description under the title, thin line between videos */
+.news .nitem{padding:2.4em 0;border-top:1px solid rgba(255,255,255,.22)}
+.news .nitem:first-child{border-top:0;padding-top:0}
+.news .nitem h4{font-family:var(--hf);font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.2;margin:0 0 .4em;color:#fff}
+.news .nitem p{margin:0 0 1em}
 </style>
 </head>
 <body>
@@ -495,22 +500,14 @@ header.site .hbar{position:relative}
   <p>Platelet-rich plasma (PRP) is made from your own blood. Dr. Kemp uses ultrasound to guide the injection into an injured tendon, ligament or joint, right in the office. It is relatively painless, and for some patients with chronic tendon problems it can help delay or avoid surgery. Results vary from person to person.</p>
   <a class="btn p" href="prp-injections.html">Read the full PRP description</a>
  </div>
- <div class="prpfig"><a href="prp-injections.html"><img src="img/prp-injection-process.svg" width="1200" height="420" loading="lazy" alt="The three steps of a PRP injection: a small blood draw, spinning the blood in a centrifuge, and an ultrasound-guided injection"></a></div>
+ <div class="prpfig"><a href="prp-injections.html"><img src="img/learn-prp-injections.jpg" width="800" height="450" loading="lazy" alt="A PRP injection into the Achilles tendon at the back of the ankle"></a></div>
 </div></section>
 <section class="band alt" id="in-the-news"><div class="wrap narrow">
  <h2 class="c">In the News</h2>
- <div class="post news"><h4>Telemedicine</h4>
-<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/rN7c-ngRmgo" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<p>Dr. Kemp discusses Telemedicine with Caroline Holly.</p>
-<h4>HEEL PAIN</h4>
-<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/fzpbxoUYufI" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<p>Dr. Kemp discusses Heel Pain / Plantar Fasciitis with Caroline Holly</p>
-<h4>Alisha</h4>
-<p>This is a 7-year-old young lady with Arthrogryposis, a condition that makes her joints stiff.</p>
-<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/IrlgiBn0XVY" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<h4>Rocket Launching a Taylor Spatial Frame</h4>
-<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/-j-D5fUjlNE" title="Rocket Launching a Taylor Spatial Frame" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<p>Because we can.</p></div>
+ <div class="post news"><div class="nitem"><h4>Telemedicine</h4><p>Dr. Kemp discusses Telemedicine with Caroline Holly.</p><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/rN7c-ngRmgo" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+<div class="nitem"><h4>HEEL PAIN</h4><p>Dr. Kemp discusses Heel Pain / Plantar Fasciitis with Caroline Holly</p><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/fzpbxoUYufI" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+<div class="nitem"><h4>Alisha</h4><p>This is a 7-year-old young lady with Arthrogryposis, a condition that makes her joints stiff.</p><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/IrlgiBn0XVY" title="Watch the video on YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+<div class="nitem"><h4>Rocket Launching a Taylor Spatial Frame</h4><p>Because we can.</p><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/-j-D5fUjlNE" title="Rocket Launching a Taylor Spatial Frame" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div>
 </div></section>
 
 </main>
@@ -519,7 +516,7 @@ header.site .hbar{position:relative}
  <div><b>Office</b><br>3015 E Magic View Dr<br>Meridian, ID 83642<br><a href="https://www.google.com/maps/search/?api=1&amp;query=3015+E+Magic+View+Dr+Meridian+ID+83642">Get directions</a></div>
  <div><b>Phone</b><br><a href="tel:+12088552410">(208) 855-2410</a><br>Fax (208) 482-5515<br>Monday to Friday, 8:00 am to 5:00 pm</div>
  <div><b>Urgent injury?</b><br><a href="walk-in-orthopedic-care.html">Direct Orthopedic Care</a><br>Walk in, every day until 8 PM<br>(208) 321-4000</div>
- <div class="fl"><b>Conditions</b><br><a href="ankle-instability.html">Ankle instability</a><br><a href="ankle-arthritis-fusion.html">Ankle arthritis & fusion</a><br><a href="bunions.html">Bunions</a><br><a href="hallux-rigidus.html">Hallux rigidus</a><br><a href="flat-foot-posterior-tibial-tendon.html">Adult flat foot</a><br><a href="plantar-fasciitis-heel-pain.html">Heel pain</a><br><a href="mortons-neuroma.html">Morton's neuroma</a><br><a href="plantar-plate-tear.html">Plantar plate tear</a><br><a href="hammer-toes-mallet-toes.html">Hammer toes</a><br><a href="tarsal-tunnel-syndrome.html">Tarsal tunnel</a></div>
+ <div class="fl"><b>Conditions</b><br><a href="ankle-instability.html">Ankle instability</a><br><a href="ankle-arthritis.html#ankle-fusion">Ankle arthritis & fusion</a><br><a href="bunions.html">Bunions</a><br><a href="hallux-rigidus.html">Hallux rigidus</a><br><a href="flat-foot-posterior-tibial-tendon.html">Adult flat foot</a><br><a href="plantar-fasciitis-heel-pain.html">Heel pain</a><br><a href="mortons-neuroma.html">Morton's neuroma</a><br><a href="plantar-plate-tear.html">Plantar plate tear</a><br><a href="hammer-toes-mallet-toes.html">Hammer toes</a><br><a href="tarsal-tunnel-syndrome.html">Tarsal tunnel</a></div>
  <div class="fl"><b><a href="post-op-care.html">Post-Op Care</a></b><br><a href="forefoot-surgery-recovery.html">Forefoot recovery</a><br><a href="ankle-surgery-recovery.html">Ankle recovery</a><br><a href="post-op-pain-management.html">Pain management</a><br><a href="big-toe-dressing-change.html">Big toe dressing</a><br><a href="recommended-products.html">Patient care products</a></div>
  <div class="fl"><b><a href="education.html">Learn</a></b><br><a href="how-to-choose-shoes.html">Choosing shoes</a></div>
 </div><p class="copy wrap">© 2026 Travis J. Kemp, MD. This website is for general information and is not a substitute for medical advice. For an emergency, call 911.</p></footer>
